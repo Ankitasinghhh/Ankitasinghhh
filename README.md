@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=435&lines=Frontend+Developer+%40+Think41;Product+Enthusiast;GTM+Strategy+%2B+Development)
+  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=F75C7E&center=true&vCenter=true&width=435&lines=SDE-1+%40+Think41;Product+Enthusiast;GTM+Strategy+%2B+Development)
 
 </div>
 
